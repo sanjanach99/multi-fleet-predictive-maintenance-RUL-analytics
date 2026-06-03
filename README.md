@@ -1,30 +1,50 @@
 # 📊 Multi-Fleet Predictive Maintenance & RUL Analytics
 
-An end-to-end Machine Learning and Business Intelligence framework designed to track equipment health, analyze drift patterns, and predict the **Remaining Useful Life (RUL)** of multi-fleet industrial assets using the NASA Turbofan Engine Dataset.
+An end-to-end Big Data Engineering and Decision Science framework designed to ingest high-frequency industrial time-series sensor streams, scale transformation pipelines, and predict the **Remaining Useful Life (RUL)** of multi-fleet turbofan assets using the NASA Turbofan Engine Dataset. 
+
+This project bridges the gap between raw telemetry data pipeline orchestration and real-time operational decision-making.
 
 ---
 
 ## 🌐 Live Interactive Dashboard
-Aap is project ka fully operational aur live control center yahan check kar sakte hain:
-👉 **[Click Here to View Live Tableau Dashboard](https://public.tableau.com/views/Multi-FleetPredictiveMaintenanceRULAnalytics/Dashboard1)**
+You can explore the fully operational, live executive control center here:
+👉 **[Click Here to View Live Interactive Dashboard](https://public.tableau.com/views/Multi-FleetPredictiveMaintenanceRULAnalytics/Dashboard1)**
 
 ---
 
-## 📁 Repository Structure & Notebook Progression
+## 💡 Project Overview: What is this project about?
+Unscheduled downtime in heavy industrial operations costs companies millions of dollars annually. This framework leverages historical sensor arrays to build a scalable system that flags equipment degradation and estimates failure horizons long before a breakdown occurs. 
 
-Project pipeline ko baseline data analysis se lekar large-scale deployment optimization tak completely design kiya gaya hai:
-
-* **`dashboards/`**: Contains Tableau layout assets and visual metadata.
-* **`data/`**: Processed data payloads (`nasa_predictive_maintenance_inference.csv`) used to drive the active dashboard charts.
-* **`notebooks/`**: 
-  * `01_Data_Understanding.ipynb`: Initial Exploratory Data Analysis (EDA) and sensor distribution modeling.
-  * `02_PySpark_FD001_Analysis.ipynb`: Scaled time-series pipeline using PySpark DataFrames for distributed data chunks.
-  * `03_MultiFleet_Analysis.ipynb`: Multi-fleet generalized data profiling and overlapping degradation mapping.
-  * `04_MultiFleet_Model_Improvement.ipynb`: Model fine-tuning, error optimization loops, and final production RUL arrays.
+The architecture is divided into two core functional paradigms:
+1. **The Data Engineering Pipeline:** Handling high-volume time-series telemetry streams across multiple distinct fleets and scaling heavy feature transformation workflows.
+2. **The Data Analytics & BI Layer:** Synthesizing continuous regression outputs into discrete operational risk tiers (*Critical, Warning, Healthy*) and building interactive visual control rooms for maintenance engineering teams.
 
 ---
 
-## 🛠️ Tech Stack Used
-* **Data & Big Data Analytics:** Python, PySpark, Pandas, NumPy, Scikit-Learn
-* **Business Intelligence:** Tableau Public
-* **Version Control:** GitHub
+## 🛠️ Technical Deep Dive: Workflow Breakdown
+
+### ⚙️ 1. Data Engineering Core (Ingestion, Scaling & Processing)
+* **Distributed Big Data Processing:** Leveraged **PySpark DataFrames** to handle massive time-series streaming simulation matrices, ensuring the preprocessing pipeline scales efficiently across multi-fleet log architectures.
+* **Feature Engineering & Transformation:** Implemented time-series rolling windows, cumulative cycle tracking, and sensor noise smoothing filters to isolate clear asset degradation trajectories.
+* **Supervised Target Formulation:** Synthesized dynamic RUL (Remaining Useful Life) target labels per asset by mapping degradation ceilings against operating lifecycles, turning raw sensor streams into ML-ready inputs.
+* **Optimized Production Payload:** Structured a clean, lightweight downstream inference payload (`nasa_predictive_maintenance_inference.csv`) optimized specifically for millisecond dashboard loading times.
+
+### 📈 2. Data Analytics & Decision Science (BI, Metrics & Domain Trends)
+* **Operational Risk Stratification:** Translated continuous predictive RUL parameters into discrete, high-impact business thresholds:
+  * 🔴 **Critical:** Assets operating below safety cycle buffers (Immediate overhaul required).
+  * 🟡 **Warning:** Declining operational margins (Schedule targeted inspection).
+  * 🟢 **Healthy:** Stable baseline performance profiles.
+* **Model Variance & Drift Tracking:** Designed fleet-wide scatter distributions comparing *Predicted vs. Actual RUL* curves to monitor model alignment and pipeline drift transparently.
+* **Executive KPI Integration:** Engineered clear, overhead operational metrics calculating Fleet Active Volume, Total Critical Assets, and System Discrepancy averages into a single viewport.
+* **Actionable Maintenance Leaderboard:** Built a dynamic data grid sorted strictly by lowest active asset lifecycles, providing field engineers with an instantaneous priority queue for maintenance planning.
+
+---
+
+## 📁 Project Directory Structure
+
+```text
+📁 Multi - Fleet Predictive Maintenance & RUL Analytics
+ │
+ ├── 📁 dashboards/      # Tableau Public workbook layouts and visual dashboard exports
+ ├── 📁 data/            # Preprocessed production payloads (nasa_predictive_maintenance_inference.csv)
+ └── 📁 notebooks/       # End-to-end Big Data pipelines and ML model progression notebooks
